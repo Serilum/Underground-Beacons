@@ -4,6 +4,8 @@
   "package": "com.serilum.undergroundbeacons.mixin",
   "compatibilityLevel": "JAVA_17",
   "mixins": [
+    "BeaconBeamSectionInvoker",
+    "BeaconBlockEntityAccessor",
     "BeaconBlockEntityMixin"
   ],
   "client": [
