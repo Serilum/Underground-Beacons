@@ -19,7 +19,7 @@ public class Util {
 		for (int y = beaconPos.getY(); y <= surfaceY; y++) {
 			BlockState checkState = level.getBlockState(checkPos.setY(y));
 			if (checkState.getBlock() instanceof BeaconBeamBlock beaconBeamBlock) {
-				lastSection = addBeamColour(beamSections, lastSection, beaconBeamBlock.getColor().getTextureDiffuseColor());
+				lastSection = addBeamColour(beamSections, lastSection, beaconBeamBlock.getColor());
 			}
 			else if (lastSection != null) {
 				lastSection.increaseHeight();
