@@ -9,4 +9,5 @@ import java.util.List;
 @Mixin(value = BeaconBlockEntity.class, priority = 1001)
 public interface BeaconBlockEntityAccessor {
 	@Accessor List<BeaconBlockEntity.BeaconBeamSection> getCheckingBeamSections();
+	@Accessor int getLastCheckY();
 }

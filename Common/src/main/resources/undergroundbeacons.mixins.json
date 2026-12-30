@@ -6,9 +6,12 @@
   "mixins": [
     "BeaconBeamSectionInvoker",
     "BeaconBlockEntityAccessor",
-    "BeaconBlockEntityMixin"
+    "BeaconBlockEntityMixin",
+    "ClientboundLevelChunkPacketDataMixin",
+    "LevelChunkMixin"
   ],
   "client": [
+    "BeaconRendererMixin"
   ],
   "server": [
   ],
